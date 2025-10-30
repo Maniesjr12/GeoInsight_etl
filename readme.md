@@ -51,18 +51,19 @@ To extract, clean, transform, and store Google Maps review and business metadata
 ## 🏗️ Folder Structure
 
 project_root/
-│
-├── data/
-│ ├── raw/ # Extracted JSON files
-│ └── processed/ # Final parquet files
-│
-├── notebooks/ or scripts/ # Your PySpark processing code
-│
-├── config.yaml # Database + folder configuration (keep private)
-├── config.yaml.example # Safe public template
-├── requirements.txt # Python dependencies
-├── .gitignore
-└── README.md
+
+- data/
+
+  - raw/ # Extracted JSON files
+  - processed/ # Final parquet files
+
+- notebooks/ or scripts/ # Your PySpark processing code
+
+- config.yaml # Database + folder configuration (keep private)
+- config.yaml.example # Safe public template
+- requirements.txt # Python dependencies
+- .gitignore
+- README.md
 
 ---
 
