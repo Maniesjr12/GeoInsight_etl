@@ -1,0 +1,10 @@
+database:
+  host:
+  port:
+  dbname:
+  user:
+  password:
+
+storage:
+  raw: "./data/raw"
+  processed: "./data/processed"
