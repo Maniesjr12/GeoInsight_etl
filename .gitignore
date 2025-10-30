@@ -39,7 +39,6 @@ logs/
 *.json
 *.jsonl
 *.xml
-*.txt
 *.zip
 *.tar
 *.gz
